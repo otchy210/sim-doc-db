@@ -846,6 +846,10 @@ const getAdultPeople = () => {
 
 ## Development
 
+Use fictional paths, folder names and file names in examples, tests and snapshots. Before pushing to this public repository, check every outgoing commit for local data, including usernames, machine names and private network addresses. Keep local configuration, logs and credentials out of Git.
+
+サンプル、テスト、スナップショットのパスやフォルダ名、ファイル名には架空の値を使ってください。公開リポジトリに push する前に、送信対象の全コミットにユーザー名、端末名、プライベートネットワークのアドレスなど、ローカル固有の情報が含まれていないことを確認してください。手元の設定、ログ、認証情報は Git に含めないでください。
+
 Use Node.js 26.15.1 (see `.nvmrc`) and npm 12.2.3. The lockfile includes TypeScript 6.0.3.
 開発には Node.js 26.15.1（`.nvmrc`）と npm 12.2.3 を使います。TypeScript 6.0.3 は依存関係と一緒にインストールされます。
 
