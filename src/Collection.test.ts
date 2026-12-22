@@ -143,13 +143,13 @@ describe('Collection', () => {
             collection.find({
                 unknown: [-1],
             });
-        }).toThrowError('Unknown field:');
+        }).toThrow('Unknown field:');
 
         expect(() => {
             collection.find({
                 noindex: [-1],
             });
-        }).toThrowError('No index:');
+        }).toThrow('No index:');
 
         expect(collection.find({}).size).toBe(0);
 

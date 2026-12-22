@@ -19,6 +19,8 @@ On the other hand, it doesn't support storing and indexing JSON directly. Meanin
 
 ### Install the library
 
+For Node.js, use version 26 or later. We recommend Node.js 26 LTS.
+
 You can add this library to your TypeScript / JavaScript project by following command.
 
 ```
@@ -439,6 +441,8 @@ SimDoc DB は TypeScript で書かれたシンプルなインメモリドキュ�
 
 ### ライブラリのインストール
 
+Node.js で利用する場合は 26 以上が必要です。26 系の LTS を推奨します。
+
 TypeScript あるいは JavaScript のプロジェクトに以下のコマンドでこのライブラリを追加することが出来ます。
 
 ```
@@ -842,8 +846,18 @@ const getAdultPeople = () => {
 
 ## Development
 
-### Initial setup
+Use Node.js 26.15.1 (see `.nvmrc`) and npm 12.2.3. The lockfile includes TypeScript 6.0.3.
+開発には Node.js 26.15.1（`.nvmrc`）と npm 12.2.3 を使います。TypeScript 6.0.3 は依存関係と一緒にインストールされます。
 
+```sh
+npm ci
+npm run lint
+npm test
+npm run build
 ```
-$ git config --local core.hooksPath .githooks
+
+To enable the Git hooks / Git フックを有効にする場合
+
+```sh
+git config --local core.hooksPath .githooks
 ```
